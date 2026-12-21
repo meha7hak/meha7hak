@@ -6,6 +6,8 @@
 
 </div>
 
+<img src="./assets/byte.svg" align="right" width="110" alt="Byte, an emerald spider with headphones swinging on a thread">
+
 ## About me
 
 I'm **Mehak**, a full-stack developer with 2 years of experience and a Computer Science Engineering student graduating in 2027. I build web apps with the MERN stack, REST APIs and FastAPI, and mobile apps with React Native and Expo. My focus now is bringing AI into real products, especially agentic AI.
