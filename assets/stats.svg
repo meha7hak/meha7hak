@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 440" width="840" height="440" font-family="Segoe UI,Helvetica,Arial,sans-serif">
 <rect width="840" height="440" rx="14" fill="#0B0F0E" stroke="#064E3B"/>
-<text x="105" y="52" font-size="32" fill="#34D399" text-anchor="middle" font-weight="700">555</text>
+<text x="105" y="52" font-size="32" fill="#34D399" text-anchor="middle" font-weight="700">562</text>
 <text x="105" y="78" font-size="14" fill="#9CA3AF" text-anchor="middle" font-weight="400">Contributions, past year</text>
-<text x="315" y="52" font-size="32" fill="#34D399" text-anchor="middle" font-weight="700">9</text>
+<text x="315" y="52" font-size="32" fill="#34D399" text-anchor="middle" font-weight="700">10</text>
 <text x="315" y="78" font-size="14" fill="#9CA3AF" text-anchor="middle" font-weight="400">Current streak (days)</text>
 <text x="525" y="52" font-size="32" fill="#34D399" text-anchor="middle" font-weight="700">14</text>
 <text x="525" y="78" font-size="14" fill="#9CA3AF" text-anchor="middle" font-weight="400">Longest streak, past year</text>
-<text x="735" y="52" font-size="32" fill="#34D399" text-anchor="middle" font-weight="700">138</text>
+<text x="735" y="52" font-size="32" fill="#34D399" text-anchor="middle" font-weight="700">139</text>
 <text x="735" y="78" font-size="14" fill="#9CA3AF" text-anchor="middle" font-weight="400">Active days</text>
 <text x="32" y="124" font-size="15" fill="#F3F4F6" text-anchor="start" font-weight="600">Contribution activity, weekly</text>
-<polygon points="32,220 32.0,220.0 46.9,220.0 61.8,215.5 76.8,215.5 91.7,218.5 106.6,217.0 121.5,218.5 136.5,205.1 151.4,197.6 166.3,211.1 181.2,209.6 196.2,214.0 211.1,208.1 226.0,215.5 240.9,211.1 255.8,144.0 270.8,214.0 285.7,206.6 300.6,188.7 315.5,220.0 330.5,220.0 345.4,220.0 360.3,220.0 375.2,220.0 390.2,217.0 405.1,220.0 420.0,220.0 434.9,218.5 449.8,220.0 464.8,220.0 479.7,220.0 494.6,220.0 509.5,215.5 524.5,218.5 539.4,208.1 554.3,167.8 569.2,206.6 584.2,161.9 599.1,184.2 614.0,181.3 628.9,167.8 643.8,191.7 658.8,194.7 673.7,208.1 688.6,196.2 703.5,173.8 718.5,202.1 733.4,196.2 748.3,181.3 763.2,196.2 778.2,220.0 793.1,173.8 808.0,181.3 808,220" fill="#064E3B" opacity=".6"/><polyline points="32.0,220.0 46.9,220.0 61.8,215.5 76.8,215.5 91.7,218.5 106.6,217.0 121.5,218.5 136.5,205.1 151.4,197.6 166.3,211.1 181.2,209.6 196.2,214.0 211.1,208.1 226.0,215.5 240.9,211.1 255.8,144.0 270.8,214.0 285.7,206.6 300.6,188.7 315.5,220.0 330.5,220.0 345.4,220.0 360.3,220.0 375.2,220.0 390.2,217.0 405.1,220.0 420.0,220.0 434.9,218.5 449.8,220.0 464.8,220.0 479.7,220.0 494.6,220.0 509.5,215.5 524.5,218.5 539.4,208.1 554.3,167.8 569.2,206.6 584.2,161.9 599.1,184.2 614.0,181.3 628.9,167.8 643.8,191.7 658.8,194.7 673.7,208.1 688.6,196.2 703.5,173.8 718.5,202.1 733.4,196.2 748.3,181.3 763.2,196.2 778.2,220.0 793.1,173.8 808.0,181.3" fill="none" stroke="#10B981" stroke-width="2"/>
+<polygon points="32,220 32.0,220.0 46.9,220.0 61.8,215.3 76.8,213.8 91.7,220.0 106.6,216.9 121.5,218.4 136.5,189.0 151.4,212.2 166.3,210.7 181.2,209.1 196.2,210.7 211.1,210.7 226.0,206.0 240.9,216.9 255.8,144.0 270.8,213.8 285.7,182.8 300.6,210.7 315.5,220.0 330.5,220.0 345.4,220.0 360.3,220.0 375.2,218.4 390.2,218.4 405.1,220.0 420.0,220.0 434.9,218.4 449.8,220.0 464.8,220.0 479.7,220.0 494.6,220.0 509.5,215.3 524.5,218.4 539.4,207.6 554.3,165.7 569.2,198.3 584.2,167.3 599.1,179.7 614.0,173.5 628.9,173.5 643.8,189.0 658.8,190.5 673.7,210.7 688.6,198.3 703.5,167.3 718.5,196.7 733.4,199.8 748.3,176.6 763.2,202.9 778.2,215.3 793.1,175.0 808.0,170.4 808,220" fill="#064E3B" opacity=".6"/><polyline points="32.0,220.0 46.9,220.0 61.8,215.3 76.8,213.8 91.7,220.0 106.6,216.9 121.5,218.4 136.5,189.0 151.4,212.2 166.3,210.7 181.2,209.1 196.2,210.7 211.1,210.7 226.0,206.0 240.9,216.9 255.8,144.0 270.8,213.8 285.7,182.8 300.6,210.7 315.5,220.0 330.5,220.0 345.4,220.0 360.3,220.0 375.2,218.4 390.2,218.4 405.1,220.0 420.0,220.0 434.9,218.4 449.8,220.0 464.8,220.0 479.7,220.0 494.6,220.0 509.5,215.3 524.5,218.4 539.4,207.6 554.3,165.7 569.2,198.3 584.2,167.3 599.1,179.7 614.0,173.5 628.9,173.5 643.8,189.0 658.8,190.5 673.7,210.7 688.6,198.3 703.5,167.3 718.5,196.7 733.4,199.8 748.3,176.6 763.2,202.9 778.2,215.3 793.1,175.0 808.0,170.4" fill="none" stroke="#10B981" stroke-width="2"/>
 <text x="32" y="260" font-size="15" fill="#F3F4F6" text-anchor="start" font-weight="600">Most-used languages</text>
-<rect x="32.0" y="274" width="542.6" height="10" fill="#10B981"/>
-<rect x="574.6" y="274" width="101.8" height="10" fill="#34D399"/>
-<rect x="676.4" y="274" width="63.4" height="10" fill="#6EE7B7"/>
-<rect x="739.8" y="274" width="37.0" height="10" fill="#047857"/>
-<rect x="776.8" y="274" width="29.6" height="10" fill="#A7F3D0"/>
-<rect x="806.4" y="274" width="1.6" height="10" fill="#065F46"/>
+<rect x="32.0" y="274" width="543.9" height="10" fill="#10B981"/>
+<rect x="575.9" y="274" width="98.9" height="10" fill="#34D399"/>
+<rect x="674.8" y="274" width="61.6" height="10" fill="#6EE7B7"/>
+<rect x="736.4" y="274" width="41.1" height="10" fill="#047857"/>
+<rect x="777.5" y="274" width="29.0" height="10" fill="#A7F3D0"/>
+<rect x="806.5" y="274" width="1.5" height="10" fill="#065F46"/>
 <circle cx="38" cy="305" r="5" fill="#10B981"/>
-<text x="52" y="310" font-size="14" fill="#F3F4F6" text-anchor="start" font-weight="400">JavaScript  69.4%</text>
+<text x="52" y="310" font-size="14" fill="#F3F4F6" text-anchor="start" font-weight="400">JavaScript  69.6%</text>
 <circle cx="308" cy="305" r="5" fill="#34D399"/>
-<text x="322" y="310" font-size="14" fill="#F3F4F6" text-anchor="start" font-weight="400">TypeScript  13.0%</text>
+<text x="322" y="310" font-size="14" fill="#F3F4F6" text-anchor="start" font-weight="400">TypeScript  12.7%</text>
 <circle cx="578" cy="305" r="5" fill="#6EE7B7"/>
-<text x="592" y="310" font-size="14" fill="#F3F4F6" text-anchor="start" font-weight="400">SCSS  8.1%</text>
+<text x="592" y="310" font-size="14" fill="#F3F4F6" text-anchor="start" font-weight="400">SCSS  7.9%</text>
 <circle cx="38" cy="331" r="5" fill="#047857"/>
-<text x="52" y="336" font-size="14" fill="#F3F4F6" text-anchor="start" font-weight="400">CSS  4.7%</text>
+<text x="52" y="336" font-size="14" fill="#F3F4F6" text-anchor="start" font-weight="400">CSS  5.3%</text>
 <circle cx="308" cy="331" r="5" fill="#A7F3D0"/>
-<text x="322" y="336" font-size="14" fill="#F3F4F6" text-anchor="start" font-weight="400">HTML  3.8%</text>
+<text x="322" y="336" font-size="14" fill="#F3F4F6" text-anchor="start" font-weight="400">HTML  3.7%</text>
 <circle cx="578" cy="331" r="5" fill="#065F46"/>
 <text x="592" y="336" font-size="14" fill="#F3F4F6" text-anchor="start" font-weight="400">Python  0.2%</text>
 <text x="32" y="370" font-size="15" fill="#F3F4F6" text-anchor="start" font-weight="600">Trophies</text>
